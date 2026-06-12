@@ -17,8 +17,18 @@
                 Personajes de la Galaxia
             </h2>
             
-            <div id="character-list" class="grid grid-cols-1 sm:grid-cols-4 md:grid-cols-4 gap-6">
-                </div>
+            <div id="character-list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 p-4">
+        </div>
+        </div>
+        <div id="comparison-section" class="max-w-4xl mx-auto mt-10 p-6 bg-slate-800 rounded-2xl border border-slate-700 shadow-xl hidden">
+            <div class="flex justify-between items-center mb-6">
+            <h2 class="text-2xl font-bold text-yellow-300"> Comparación de Personajes</h2>
+            <button id="clear-comparison-btn" class="bg-red-500 hover:bg-red-600 text-white font-semibold py-2 px-4 rounded-xl transition duration-200">
+            Limpiar Comparación
+            </button>
+        </div>
+    
+        <div id="comparison-table-container" class="overflow-x-auto"></div>
         </div>
 
         <div class="flex justify-center gap-4 mt-8">
